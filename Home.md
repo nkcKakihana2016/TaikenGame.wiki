@@ -1,1 +1,2 @@
-Welcome to the TaikenGame wiki!
+体験入学用のゲーム制作wikiです
+
